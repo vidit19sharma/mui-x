@@ -52,7 +52,7 @@
     "@mui/x-chat-headless": "workspace:*",
     "@mui/x-internals": "workspace:*",
     "clsx": "catalog:",
-    "markdown-to-jsx": "^9.11.0",
+    "markdown-to-jsx": "^9.12.0",
     "prop-types": "catalog:",
     "remend": "^1.5.2"
   },
